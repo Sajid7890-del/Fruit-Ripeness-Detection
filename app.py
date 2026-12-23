@@ -18,9 +18,9 @@ import matplotlib.pyplot as plt
 from PIL import Image
 
 from predict import RipenessPredictor, FRUIT_TYPES, RIPENESS_LEVELS
-from utils.preprocessing import read_image_from_bytes, draw_prediction_overlay, InvalidImageError
-from utils.history_manager import add_record, get_history, clear_history, get_summary_stats
-from utils.report_generator import generate_pdf_report
+from preprocessing import read_image_from_bytes, draw_prediction_overlay, InvalidImageError
+from history_manager import add_record, get_history, clear_history, get_summary_stats
+from report_generator import generate_pdf_report
 
 # --------------------------------------------------------------------------
 # Page config & theme
