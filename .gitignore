@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+dataset/*_flat/
+reports/saved_images/
+reports/*.pdf
+reports/prediction_history.csv
+.DS_Store
+models/*.h5
