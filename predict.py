@@ -15,7 +15,7 @@ import os
 import json
 import numpy as np
 
-from utils.preprocessing import preprocess_for_model, basic_quality_check, InvalidImageError
+from preprocessing import preprocess_for_model, basic_quality_check, InvalidImageError
 
 MODEL_PATH = os.path.join("models", "fruit_ripeness_model.h5")
 CLASS_INDEX_PATH = os.path.join("models", "class_indices.json")
